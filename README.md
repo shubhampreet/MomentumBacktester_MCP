@@ -13,5 +13,5 @@ Backtests a momentum rotation strategy on Indian ETFs, using daily price data fr
 - Equity curve and drawdown chart, with CSV and JSON exports<br>
 - MCP server, so an AI assistant can run and compare backtests<br>
 <h1>How to run this</h1><br><br>
-- After downloading run pip install -r requirements.txt
+- After downloading run pip install -r requirements.txt<br>
 - Connect MCP AI Client to mcp_server.py
